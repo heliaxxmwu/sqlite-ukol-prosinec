@@ -1,0 +1,16 @@
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\bin\Debug\ConsoleApp4.exe.config
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\bin\Debug\ConsoleApp4.exe
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\bin\Debug\ConsoleApp4.pdb
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\bin\Debug\EntityFramework.dll
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\bin\Debug\System.Data.SQLite.dll
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\bin\Debug\EntityFramework.xml
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\bin\Debug\System.Data.SQLite.xml
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\obj\Debug\ConsoleApp4.csproj.AssemblyReference.cache
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\obj\Debug\ConsoleApp4.csproj.CoreCompileInputs.cache
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\obj\Debug\ConsoleA.3A898A1B.Up2Date
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\obj\Debug\ConsoleApp4.exe
+C:\Users\Planitia\source\repos\ConsoleApp4\ConsoleApp4\obj\Debug\ConsoleApp4.pdb
